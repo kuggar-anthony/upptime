@@ -1,7 +1,7 @@
 url: https://status.cloud.mongodb.com/api/v2/status.json
 status: up
 code: 200
-responseTime: 377
-lastUpdated: 2027-01-01T03:22:22.633Z
+responseTime: 164
+lastUpdated: 2027-01-02T02:59:16.405Z
 startTime: 2023-01-04T06:05:39.000Z
 generator: Upptime <https://github.com/upptime/upptime>
